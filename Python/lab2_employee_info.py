@@ -1,21 +1,23 @@
 # employee information  system
 
-emp_name = input("enter the employee's name: ")
-print("type:",type(emp_name))
-emp_id = int(input("enter the employee's id: "))
-print("type:",type(emp_id))
-emp_salary = float(input("enter the employee's salary: "))
-print("type:",type(emp_salary))
-emp_dep = input("enter the department of the employee: ")
-print("type:",type(emp_dep))
-active = bool(input("is the employee active or not (yes/no): "))
-print("type:",type(active))
-print("                 ")
-print("                 ")
-print("                 ")
-print("------employee details------")
-print("Name      : ",emp_name)
-print("ID        : ",emp_id)
-print("salary    : ",emp_salary)
-print("departent : ",emp_dep)
-print("active    : ",active)
+name = input("Enter Employee Name: ")
+print("  Data type:", type(name))
+
+emp_id = int(input("Enter Employee ID: "))
+print("  Data type:", type(emp_id))
+
+salary = float(input("Enter Salary: "))
+print("  Data type:", type(salary))
+
+department = input("Enter Department: ")
+print("  Data type:", type(department))
+
+active = input("Is the employee active? (yes/no): ").strip().lower() == "yes"
+print("  Data type:", type(active))
+
+print("\n--- Employee Details ---")
+print("Name       :", name)
+print("ID         :", emp_id)
+print("Salary     :", salary)
+print("Department :", department)
+print("Active     :", active)
