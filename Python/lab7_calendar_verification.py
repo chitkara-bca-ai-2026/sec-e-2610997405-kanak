@@ -21,7 +21,7 @@ else:
     else:
         print("common year")
         print("reason : not divisible by 4")
-    if year=="leap year":
+    if year=='leap year':
         print("february has 29 days ")
         print("this year hase 366 days ")
     else:
