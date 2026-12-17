@@ -1,19 +1,25 @@
  
 # student fee calculator 
-name = input("enter the name of the student: ")
-dep = input("enter the department of the student: ")
-roll_no = int(input("enter the roll no of the student: "))
-t_fees =  int(input("enter the tution fees of the student: "))
-e_fees = int(input("enter the examination fees of the student: "))
-lib_fees = int(input("enter the library fees of the student: "))
-total_fees = t_fees + e_fees + lib_fees
-print("total fees: ",total_fees)
-discount = int(input("enter the discount provided: "))
-fees_after_discount = total_fees - discount
-print("fees after discount: ",fees_after_discount)
-anual_fees = fees_after_discount * 2
-print("anual fees: ",anual_fees)
-monthly_fees = anual_fees//12
-print("monthly fees: ",monthly_fees)
+tuition_fee = float(input("Enter Tuition Fee: "))
+lab_fee = float(input("Enter Lab Fee: "))
+library_fee = float(input("Enter Library Fee: "))
+exam_fee = float(input("Enter Exam Fee: "))
+discount = float(input("Enter Discount Amount: "))
+
+total_fee = tuition_fee + lab_fee + library_fee + exam_fee
+fee_after_discount = total_fee - discount
+annual_fee = fee_after_discount * 2
+monthly_installment = annual_fee / 12
+
+print()
+print("Tuition Fee:", tuition_fee)
+print("Lab Fee:", lab_fee)
+print("Library Fee:", library_fee)
+print("Exam Fee:", exam_fee)
+print("Total Fee:", total_fee)
+print("Discount:", discount)
+print("Fee after Discount:", fee_after_discount)
+print("Annual Fee:", annual_fee)
+print("Monthly Installment:", round(monthly_installment, 2))
 
  
